@@ -5,6 +5,16 @@ comes from real price history replayed through the production engine, with
 fees, spread and stop slippage. "Unseen" means the strategy's numbers were
 measured only on earlier data, then scored on a later period.
 
+## 15 Nov 2026: weekly round (covers 1 and 8 Nov, which were interrupted)
+
+The 1 Nov round stopped after its backtest when the session restarted; the 8 Nov round stopped at its first database query (an approval prompt went unanswered). Nothing was changed in either.
+
+**Backtest on fresh data** (`npm run backtest -- --cash 350`): unseen 2023-01 → now $350 → $481 (+37%), max drawdown 14%, 51 trades, 41% wins. Identical to 29 Oct: there have been no breakouts since (markets falling), so no new trades. 5-month windows: profitable 52% of the time, median +0.4%.
+
+**Robustness** (`variants.ts`, kill switch on real losses): unchanged from 29 Oct. No variant beats 55/20/3 on both CoinJar and Binance unseen periods; 8 of 9 profitable on both.
+
+- **Decision:** no change to the strategy or settings.
+
 ## 29 Oct 2026: robustness of Donchian 55/20/3, kill-switch basis, 2018 crash
 
 Script: `npx tsx scripts/research/variants.ts --basis mark|cost`
