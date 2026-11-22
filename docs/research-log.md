@@ -5,6 +5,16 @@ comes from real price history replayed through the production engine, with
 fees, spread and stop slippage. "Unseen" means the strategy's numbers were
 measured only on earlier data, then scored on a later period.
 
+## 22 Nov 2026: weekly round
+
+**Market:** every traded market fell 22–28% over the past 30 days (BTCAUD 115k → 91k). No 55-day breakout is anywhere near: they need +37% (BTC) to +67% (DOGE) to signal. One live-price cycle (`npm run tick:local`) took no action. Sitting in cash through this fall is the strategy working as designed; buy-and-hold lost about a quarter.
+
+**Backtest / robustness:** unchanged (no new trades in the data). Unseen 2023-01 → now $350 → $481 (+37%), 14% max drawdown. No variant beats 55/20/3 on both datasets.
+
+**Not done:** the database health check, closed-trade comparison and lead-lag analysis. Database queries now need an approval, and for two weeks that went unanswered while the round ran unattended. Deployed endpoints answer correctly (401 without the secret).
+
+- **Decision:** no change.
+
 ## 15 Nov 2026: weekly round (covers 1 and 8 Nov, which were interrupted)
 
 The 1 Nov round stopped after its backtest when the session restarted; the 8 Nov round stopped at its first database query (an approval prompt went unanswered). Nothing was changed in either.
