@@ -5,6 +5,18 @@ comes from real price history replayed through the production engine, with
 fees, spread and stop slippage. "Unseen" means the strategy's numbers were
 measured only on earlier data, then scored on a later period.
 
+## 6 Dec 2026: weekly round (market crash)
+
+**Market:** a sharp crash on 3–5 Dec. BTCUSD on Binance fell from ~59k to ~43k (−27% in three days), confirmed against CoinJar (BTCAUD 65.6k at ~1.52 USDT/AUD). Over 30 days every traded market is down 33–40%. Breakout distances are now +80–85% for all five. One live-price cycle took no action.
+
+The bot has held no positions through the fall (no breakouts since it started), so the crash cost it nothing. This is the case trend following is designed for.
+
+**Backtest / robustness:** unchanged. Unseen 2023-01 → now $350 → $481 (+37%), 14% max drawdown; no variant beats 55/20/3 on both datasets.
+
+**Not done:** the database health check (still needs the user's approval).
+
+- **Decision:** no change.
+
 ## 29 Nov 2026: weekly round
 
 **Market:** still falling, more slowly: down 20–23% over 30 days (BTCAUD 89k). Breakout distances: BTC +40%, XRP +55%, ETH +58%, DOGE +63%, SOL +65%. One live-price cycle took no action.
